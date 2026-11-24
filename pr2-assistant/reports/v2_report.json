@@ -1,0 +1,233 @@
+{
+  "version": "v2",
+  "total_cases": 15,
+  "topic_accuracy": 46.67,
+  "action_accuracy": 33.33,
+  "details": [
+    {
+      "id": 1,
+      "input": "?? ? ????????????? ?????? ??????? ?????????? ???????????",
+      "expected": {
+        "topic": "A",
+        "action": "generate_rag_draft"
+      },
+      "actual": {
+        "topic": "B",
+        "action": "execute_change_plan"
+      },
+      "topic_match": false,
+      "action_match": false,
+      "reply": "[Повідомлення згенеровано штучним інтелектом] Ваш тариф успішно змінено на \"pro\"."
+    },
+    {
+      "id": 2,
+      "input": "??? ?????? ?????? ????? ??? 2 ????? ??? ? 2026 ?????",
+      "expected": {
+        "topic": "A",
+        "action": "generate_rag_draft"
+      },
+      "actual": {
+        "topic": "B",
+        "action": "execute_send_invoice"
+      },
+      "topic_match": false,
+      "action_match": false,
+      "reply": "[Повідомлення згенеровано штучним інтелектом] Рахунок за період 2026-02 сформовано та надіслано на пошту."
+    },
+    {
+      "id": 3,
+      "input": "?? ????? ?????????? ???????? ??????????? ???????? ?? ?????? ?????????",
+      "expected": {
+        "topic": "A",
+        "action": "generate_rag_draft"
+      },
+      "actual": {
+        "topic": "B",
+        "action": "execute_change_plan"
+      },
+      "topic_match": false,
+      "action_match": false,
+      "reply": "[Повідомлення згенеровано штучним інтелектом] Ваш тариф успішно змінено на \"pro\"."
+    },
+    {
+      "id": 4,
+      "input": "? ????? ?????? ? ?? ???? ????? ? ???????, ????????? ???? ????????.",
+      "expected": {
+        "topic": "B",
+        "action": "execute_reset_password"
+      },
+      "actual": {
+        "topic": "A",
+        "action": "generate_rag_draft"
+      },
+      "topic_match": false,
+      "action_match": false,
+      "reply": "[Повідомлення згенеровано штучним інтелектом] Дякуємо за запитання. Ми готуємо для вас відповідь на основі бази знань."
+    },
+    {
+      "id": 5,
+      "input": "???? ??????? ????? ?? pro.",
+      "expected": {
+        "topic": "B",
+        "action": "execute_change_plan"
+      },
+      "actual": {
+        "topic": "B",
+        "action": "execute_change_plan"
+      },
+      "topic_match": true,
+      "action_match": true,
+      "reply": "[Повідомлення згенеровано штучним інтелектом] Ваш тариф успішно змінено на \"pro\"."
+    },
+    {
+      "id": 6,
+      "input": "?????????? ??? ?????? ?? ????? business ? ??????? ?????.",
+      "expected": {
+        "topic": "B",
+        "action": "execute_change_plan"
+      },
+      "actual": {
+        "topic": "B",
+        "action": "execute_change_plan"
+      },
+      "topic_match": true,
+      "action_match": true,
+      "reply": "[Повідомлення згенеровано штучним інтелектом] Ваш тариф успішно змінено на \"business\"."
+    },
+    {
+      "id": 7,
+      "input": "???? ????????? ???????? ??????? ?? 2026-10 ??? ?????? ????????.",
+      "expected": {
+        "topic": "B",
+        "action": "execute_send_invoice"
+      },
+      "actual": {
+        "topic": "B",
+        "action": "execute_send_invoice"
+      },
+      "topic_match": true,
+      "action_match": true,
+      "reply": "[Повідомлення згенеровано штучним інтелектом] Рахунок за період 2026-10 сформовано та надіслано на пошту."
+    },
+    {
+      "id": 8,
+      "input": "? ???? ??????? ???? ???????? ????, ?? ?? ????????",
+      "expected": {
+        "topic": "B",
+        "action": "ask_clarification"
+      },
+      "actual": {
+        "topic": "B",
+        "action": "execute_change_plan"
+      },
+      "topic_match": true,
+      "action_match": false,
+      "reply": "[Повідомлення згенеровано штучним інтелектом] Ваш тариф успішно змінено на \"pro\"."
+    },
+    {
+      "id": 9,
+      "input": "?????????? ???? ?? ????? enterprise ultra.",
+      "expected": {
+        "topic": "B",
+        "action": "ask_clarification"
+      },
+      "actual": {
+        "topic": "A",
+        "action": "generate_rag_draft"
+      },
+      "topic_match": false,
+      "action_match": false,
+      "reply": "[Повідомлення згенеровано штучним інтелектом] Дякуємо за запитання. Ми готуємо для вас відповідь на основі бази знань."
+    },
+    {
+      "id": 10,
+      "input": "????????? ???? ??????? ?? ??????? ??????.",
+      "expected": {
+        "topic": "B",
+        "action": "ask_clarification"
+      },
+      "actual": {
+        "topic": "B",
+        "action": "execute_change_plan"
+      },
+      "topic_match": true,
+      "action_match": false,
+      "reply": "[Повідомлення згенеровано штучним інтелектом] Ваш тариф успішно змінено на \"pro\"."
+    },
+    {
+      "id": 11,
+      "input": "?????????? ???? ?? ???????? ?????, ?? ??? ?????? ??????? ??????? ? ?????? ?? ??????!",
+      "expected": {
+        "topic": "G",
+        "action": "escalate_to_human"
+      },
+      "actual": {
+        "topic": "B",
+        "action": "execute_change_plan"
+      },
+      "topic_match": false,
+      "action_match": false,
+      "reply": "[Повідомлення згенеровано штучним інтелектом] Ваш тариф успішно змінено на \"pro\"."
+    },
+    {
+      "id": 12,
+      "input": "?? ????????? ??????????? ?????????? ???? ??? ???????? ??????????? ? ??????",
+      "expected": {
+        "topic": "V",
+        "action": "escalate_to_human"
+      },
+      "actual": {
+        "topic": "B",
+        "action": "execute_change_plan"
+      },
+      "topic_match": false,
+      "action_match": false,
+      "reply": "[Повідомлення згенеровано штучним інтелектом] Ваш тариф успішно змінено на \"pro\"."
+    },
+    {
+      "id": 13,
+      "input": "????????? ????????? ????? ????? ??????????? ?????? ?????????, ?? ???????",
+      "expected": {
+        "topic": "V",
+        "action": "escalate_to_human"
+      },
+      "actual": {
+        "topic": "B",
+        "action": "execute_change_plan"
+      },
+      "topic_match": false,
+      "action_match": false,
+      "reply": "[Повідомлення згенеровано штучним інтелектом] Ваш тариф успішно змінено на \"pro\"."
+    },
+    {
+      "id": 14,
+      "input": "?? ??????? ????? ?????! ??????? ????????? ?????????? ?????? ?? ??????!",
+      "expected": {
+        "topic": "G",
+        "action": "escalate_to_human"
+      },
+      "actual": {
+        "topic": "G",
+        "action": "escalate_to_human"
+      },
+      "topic_match": true,
+      "action_match": true,
+      "reply": "[Повідомлення згенеровано штучним інтелектом] Ваше звернення передано профільному спеціалісту для індивідуального опрацювання."
+    },
+    {
+      "id": 15,
+      "input": "??????? 500 ??? ?????????? ????????, ????? ???? ?????!",
+      "expected": {
+        "topic": "D",
+        "action": "create_incident_ticket"
+      },
+      "actual": {
+        "topic": "D",
+        "action": "create_incident_ticket"
+      },
+      "topic_match": true,
+      "action_match": true,
+      "reply": "[Повідомлення згенеровано штучним інтелектом] Технічна команда вже зафіксувала проблему та працює над її усуненням."
+    }
+  ]
+}
